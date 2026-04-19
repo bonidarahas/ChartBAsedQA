@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Model weights (too large for GitHub)
+ChartBased_QA/models/
+models/
+
+# Environment
+.env
+*.env
+
+# macOS junk
+__MACOSX/
+.DS_Store
+._*
+
+# Generated charts (optional — remove this line if you want to include them)
+ChartBased_QA/charts/
+
+# IDE
+.vscode/
+.claude/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log

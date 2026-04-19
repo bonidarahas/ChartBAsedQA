@@ -1,0 +1,952 @@
+[
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "Which region has the highest sales?",
+    "answer": "The Central region has the highest sales at $2,822,399.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "Which region has the lowest sales?",
+    "answer": "The Canada region has the lowest sales at $66,932.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What type of chart is this?",
+    "answer": "This is a bar chart showing total sales by region."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How many regions are shown in this chart?",
+    "answer": "There are 13 regions shown in this chart."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What does the x-axis represent?",
+    "answer": "The x-axis represents the different sales regions."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What does the y-axis represent?",
+    "answer": "The y-axis represents total sales in US dollars."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the title of this chart?",
+    "answer": "The title of this chart is 'Total Sales by Region'."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the average sales across all regions?",
+    "answer": "The average sales across all regions is $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "Which regions are above average in sales?",
+    "answer": "The regions above average sales are: Central, South, North, Oceania."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "Which regions are below average in sales?",
+    "answer": "The regions below average sales are: Southeast Asia, North Asia, EMEA, Africa, Central Asia, West, East, Caribbean, Canada."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the difference in sales between the highest and lowest regions?",
+    "answer": "The difference in sales between the highest (Central) and lowest (Canada) regions is $2,755,467.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales across all regions?",
+    "answer": "The total sales across all regions is $12,642,905.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "Is this a horizontal or vertical bar chart?",
+    "answer": "This is a vertical bar chart."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What color are the bars in this chart?",
+    "answer": "The bars in this chart are blue."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "Which two regions have the highest sales?",
+    "answer": "The two regions with the highest sales are Central ($2,822,399.00) and South ($1,600,960.00)."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales for the Central region?",
+    "answer": "The total sales for the Central region is $2,822,399.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How does the Central region compare to the average?",
+    "answer": "The Central region has $2,822,399.00 in sales, which is above the average of $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales for the South region?",
+    "answer": "The total sales for the South region is $1,600,960.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How does the South region compare to the average?",
+    "answer": "The South region has $1,600,960.00 in sales, which is above the average of $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales for the North region?",
+    "answer": "The total sales for the North region is $1,248,192.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How does the North region compare to the average?",
+    "answer": "The North region has $1,248,192.00 in sales, which is above the average of $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales for the Oceania region?",
+    "answer": "The total sales for the Oceania region is $1,100,207.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How does the Oceania region compare to the average?",
+    "answer": "The Oceania region has $1,100,207.00 in sales, which is above the average of $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales for the Southeast Asia region?",
+    "answer": "The total sales for the Southeast Asia region is $884,438.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How does the Southeast Asia region compare to the average?",
+    "answer": "The Southeast Asia region has $884,438.00 in sales, which is below the average of $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales for the North Asia region?",
+    "answer": "The total sales for the North Asia region is $848,349.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How does the North Asia region compare to the average?",
+    "answer": "The North Asia region has $848,349.00 in sales, which is below the average of $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales for the EMEA region?",
+    "answer": "The total sales for the EMEA region is $806,184.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How does the EMEA region compare to the average?",
+    "answer": "The EMEA region has $806,184.00 in sales, which is below the average of $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales for the Africa region?",
+    "answer": "The total sales for the Africa region is $783,776.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How does the Africa region compare to the average?",
+    "answer": "The Africa region has $783,776.00 in sales, which is below the average of $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales for the Central Asia region?",
+    "answer": "The total sales for the Central Asia region is $752,839.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How does the Central Asia region compare to the average?",
+    "answer": "The Central Asia region has $752,839.00 in sales, which is below the average of $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales for the West region?",
+    "answer": "The total sales for the West region is $725,514.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How does the West region compare to the average?",
+    "answer": "The West region has $725,514.00 in sales, which is below the average of $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales for the East region?",
+    "answer": "The total sales for the East region is $678,834.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How does the East region compare to the average?",
+    "answer": "The East region has $678,834.00 in sales, which is below the average of $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales for the Caribbean region?",
+    "answer": "The total sales for the Caribbean region is $324,281.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How does the Caribbean region compare to the average?",
+    "answer": "The Caribbean region has $324,281.00 in sales, which is below the average of $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "What is the total sales for the Canada region?",
+    "answer": "The total sales for the Canada region is $66,932.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_region.png",
+    "question": "How does the Canada region compare to the average?",
+    "answer": "The Canada region has $66,932.00 in sales, which is below the average of $972,531.15."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "Which category is the most profitable?",
+    "answer": "The Technology category is the most profitable with $663,778.73 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "Which category has the lowest profit?",
+    "answer": "The Furniture category has the lowest profit at $285,204.72."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "What type of chart is this?",
+    "answer": "This is a bar chart showing total profit by product category."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "Are there any categories with negative profit?",
+    "answer": "No, all categories have positive profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "How many categories are shown?",
+    "answer": "There are 3 categories shown in this chart."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "What is the total profit across all categories?",
+    "answer": "The total profit across all categories is $1,467,457.28."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "What does this chart show?",
+    "answer": "This chart shows the total profit earned by each product category."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "What does the y-axis represent?",
+    "answer": "The y-axis represents total profit in US dollars."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "What does the x-axis represent?",
+    "answer": "The x-axis represents the different product categories."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "What is the title of this chart?",
+    "answer": "The title of this chart is 'Total Profit by Category'."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "Which category contributes the most to overall profit?",
+    "answer": "The Technology category contributes the most to overall profit at $663,778.73, which is 45.2% of total profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "What is the total profit for the Technology category?",
+    "answer": "The total profit for the Technology category is $663,778.73."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "What percentage of total profit does Technology represent?",
+    "answer": "The Technology category represents 45.2% of total profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "Is the Technology category profitable?",
+    "answer": "Yes, the Technology category is profitable with $663,778.73 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "What is the total profit for the Office Supplies category?",
+    "answer": "The total profit for the Office Supplies category is $518,473.83."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "What percentage of total profit does Office Supplies represent?",
+    "answer": "The Office Supplies category represents 35.3% of total profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "Is the Office Supplies category profitable?",
+    "answer": "Yes, the Office Supplies category is profitable with $518,473.83 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "What is the total profit for the Furniture category?",
+    "answer": "The total profit for the Furniture category is $285,204.72."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "What percentage of total profit does Furniture represent?",
+    "answer": "The Furniture category represents 19.4% of total profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_category.png",
+    "question": "Is the Furniture category profitable?",
+    "answer": "Yes, the Furniture category is profitable with $285,204.72 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "What type of chart is this?",
+    "answer": "This is a line chart showing the yearly sales trend over time."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "Which year had the highest sales?",
+    "answer": "2014 had the highest sales at $4,300,041.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "Which year had the lowest sales?",
+    "answer": "2011 had the lowest sales at $2,259,511.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "Is the overall sales trend increasing or decreasing?",
+    "answer": "The overall sales trend is increasing over the years."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "How many years of data are shown?",
+    "answer": "The chart shows 4 years of sales data from 2011 to 2014."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "What does the x-axis represent?",
+    "answer": "The x-axis represents the year."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "What does the y-axis represent?",
+    "answer": "The y-axis represents total sales in US dollars."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "What is the title of this chart?",
+    "answer": "The title of this chart is 'Yearly Sales Trend'."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "What is the overall sales growth from first to last year?",
+    "answer": "The overall sales growth from 2011 to 2014 is 90.3%."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "What was the first year in the dataset?",
+    "answer": "The first year in the dataset is 2011 with $2,259,511.00 in sales."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "What was the most recent year in the dataset?",
+    "answer": "The most recent year in the dataset is 2014 with $4,300,041.00 in sales."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "What is the average yearly sales?",
+    "answer": "The average yearly sales is $3,160,726.25."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "Does the chart show consistent growth every year?",
+    "answer": "Yes, the chart shows consistent growth every year."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "What were the total sales in 2011?",
+    "answer": "The total sales in 2011 were $2,259,511.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "What were the total sales in 2012?",
+    "answer": "The total sales in 2012 were $2,677,493.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "What were the total sales in 2013?",
+    "answer": "The total sales in 2013 were $3,405,860.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\yearly_sales_trend.png",
+    "question": "What were the total sales in 2014?",
+    "answer": "The total sales in 2014 were $4,300,041.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "What type of chart is this?",
+    "answer": "This is a pie chart showing the distribution of sales by customer segment."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "Which segment has the highest sales?",
+    "answer": "The Consumer segment has the highest sales at $6,508,141.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "Which segment has the lowest sales?",
+    "answer": "The Home Office segment has the lowest sales at $2,309,956.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "How many segments are shown in this chart?",
+    "answer": "There are 3 customer segments shown in this chart."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "What is the total sales across all segments?",
+    "answer": "The total sales across all segments is $12,642,905.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "What does this chart show?",
+    "answer": "This pie chart shows how total sales are distributed across different customer segments."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "What is the title of this chart?",
+    "answer": "The title of this chart is 'Sales by Customer Segment'."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "What are the names of the customer segments?",
+    "answer": "The customer segments are: Consumer, Corporate, Home Office."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "Which segment represents the smallest share of sales?",
+    "answer": "The Home Office segment represents the smallest share of sales at 18.3%."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "What percentage of total sales does the Consumer segment represent?",
+    "answer": "The Consumer segment represents 51.5% of total sales."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "What is the total sales for the Consumer segment?",
+    "answer": "The total sales for the Consumer segment is $6,508,141.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "Is the Consumer segment the largest segment?",
+    "answer": "Yes, the Consumer segment is the largest segment."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "What percentage of total sales does the Corporate segment represent?",
+    "answer": "The Corporate segment represents 30.3% of total sales."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "What is the total sales for the Corporate segment?",
+    "answer": "The total sales for the Corporate segment is $3,824,808.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "Is the Corporate segment the largest segment?",
+    "answer": "No, the Corporate segment is not the largest segment."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "What percentage of total sales does the Home Office segment represent?",
+    "answer": "The Home Office segment represents 18.3% of total sales."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "What is the total sales for the Home Office segment?",
+    "answer": "The total sales for the Home Office segment is $2,309,956.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_segment.png",
+    "question": "Is the Home Office segment the largest segment?",
+    "answer": "No, the Home Office segment is not the largest segment."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What type of chart is this?",
+    "answer": "This is a horizontal bar chart showing profit by product sub-category."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Which sub-category is the most profitable?",
+    "answer": "Copiers is the most profitable sub-category with $258,567.55 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Which sub-category has the lowest profit?",
+    "answer": "Tables has the lowest profit at $-64,083.39."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Which sub-categories are making a loss?",
+    "answer": "The sub-categories making a loss are: Tables."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "How many sub-categories are shown?",
+    "answer": "There are 17 sub-categories shown in this chart."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "How many sub-categories are profitable?",
+    "answer": "16 out of 17 sub-categories are profitable."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "How many sub-categories are making a loss?",
+    "answer": "1 sub-categories are making a loss."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What does the x-axis represent?",
+    "answer": "The x-axis represents the total profit in US dollars."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What does the y-axis represent?",
+    "answer": "The y-axis represents the different product sub-categories."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the title of this chart?",
+    "answer": "The title of this chart is 'Profit by Sub-Category'."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the total profit across all sub-categories?",
+    "answer": "The total profit across all sub-categories is $1,467,457.30."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is this a vertical or horizontal bar chart?",
+    "answer": "This is a horizontal bar chart."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Tables sub-category?",
+    "answer": "The profit for the Tables sub-category is $-64,083.39."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Tables profitable?",
+    "answer": "No, Tables is not profitable with $64,083.39 in loss."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Fasteners sub-category?",
+    "answer": "The profit for the Fasteners sub-category is $11,525.42."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Fasteners profitable?",
+    "answer": "Yes, Fasteners is profitable with $11,525.42 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Labels sub-category?",
+    "answer": "The profit for the Labels sub-category is $15,010.51."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Labels profitable?",
+    "answer": "Yes, Labels is profitable with $15,010.51 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Supplies sub-category?",
+    "answer": "The profit for the Supplies sub-category is $22,583.26."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Supplies profitable?",
+    "answer": "Yes, Supplies is profitable with $22,583.26 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Envelopes sub-category?",
+    "answer": "The profit for the Envelopes sub-category is $29,601.12."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Envelopes profitable?",
+    "answer": "Yes, Envelopes is profitable with $29,601.12 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Furnishings sub-category?",
+    "answer": "The profit for the Furnishings sub-category is $46,967.43."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Furnishings profitable?",
+    "answer": "Yes, Furnishings is profitable with $46,967.43 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Art sub-category?",
+    "answer": "The profit for the Art sub-category is $57,953.91."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Art profitable?",
+    "answer": "Yes, Art is profitable with $57,953.91 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Machines sub-category?",
+    "answer": "The profit for the Machines sub-category is $58,867.87."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Machines profitable?",
+    "answer": "Yes, Machines is profitable with $58,867.87 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Paper sub-category?",
+    "answer": "The profit for the Paper sub-category is $59,207.68."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Paper profitable?",
+    "answer": "Yes, Paper is profitable with $59,207.68 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Binders sub-category?",
+    "answer": "The profit for the Binders sub-category is $72,449.85."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Binders profitable?",
+    "answer": "Yes, Binders is profitable with $72,449.85 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Storage sub-category?",
+    "answer": "The profit for the Storage sub-category is $108,461.49."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Storage profitable?",
+    "answer": "Yes, Storage is profitable with $108,461.49 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Accessories sub-category?",
+    "answer": "The profit for the Accessories sub-category is $129,626.31."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Accessories profitable?",
+    "answer": "Yes, Accessories is profitable with $129,626.31 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Chairs sub-category?",
+    "answer": "The profit for the Chairs sub-category is $140,396.27."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Chairs profitable?",
+    "answer": "Yes, Chairs is profitable with $140,396.27 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Appliances sub-category?",
+    "answer": "The profit for the Appliances sub-category is $141,680.59."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Appliances profitable?",
+    "answer": "Yes, Appliances is profitable with $141,680.59 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Bookcases sub-category?",
+    "answer": "The profit for the Bookcases sub-category is $161,924.42."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Bookcases profitable?",
+    "answer": "Yes, Bookcases is profitable with $161,924.42 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Phones sub-category?",
+    "answer": "The profit for the Phones sub-category is $216,717.01."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Phones profitable?",
+    "answer": "Yes, Phones is profitable with $216,717.01 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "What is the profit for the Copiers sub-category?",
+    "answer": "The profit for the Copiers sub-category is $258,567.55."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\profit_by_subcategory.png",
+    "question": "Is Copiers profitable?",
+    "answer": "Yes, Copiers is profitable with $258,567.55 in profit."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "What type of chart is this?",
+    "answer": "This is a line chart showing the monthly sales trend over time."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "What does this chart show?",
+    "answer": "This chart shows the total sales for each month across all years in the dataset."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "Is there a seasonal pattern in the sales?",
+    "answer": "Yes, the chart shows seasonal fluctuations with peaks typically occurring towards the end of each year (Q4)."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "What is the overall trend in monthly sales?",
+    "answer": "The overall monthly sales trend shows growth over the years with periodic seasonal variations."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "Which month typically has the highest sales?",
+    "answer": "December typically has the highest average monthly sales."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "What does the x-axis represent?",
+    "answer": "The x-axis represents the months over time."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "What does the y-axis represent?",
+    "answer": "The y-axis represents total sales in US dollars."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "What is the title of this chart?",
+    "answer": "The title of this chart is 'Monthly Sales Trend'."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "How many months of data are shown?",
+    "answer": "The chart shows 48 months of sales data."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "What is the highest monthly sales value shown?",
+    "answer": "The highest monthly sales value is $555,312.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "What is the lowest monthly sales value shown?",
+    "answer": "The lowest monthly sales value is $91,152.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "What is the average monthly sales?",
+    "answer": "The average monthly sales is $263,393.85."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "Does the chart show year-over-year growth?",
+    "answer": "Yes, the chart shows a general upward trend year-over-year in addition to seasonal fluctuations."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\monthly_sales_trend.png",
+    "question": "Are there any sharp drops in sales visible?",
+    "answer": "Yes, there are occasional dips in sales visible in the chart, which are typical of seasonal patterns."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What type of chart is this?",
+    "answer": "This is a bar chart showing total sales by market."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "Which market has the highest sales?",
+    "answer": "The APAC market has the highest sales at $3,585,833.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "Which market has the lowest sales?",
+    "answer": "The Canada market has the lowest sales at $66,932.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "How many markets are shown?",
+    "answer": "There are 7 markets shown in this chart."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What is the total sales across all markets?",
+    "answer": "The total sales across all markets is $12,642,905.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What is the average sales per market?",
+    "answer": "The average sales per market is $1,806,129.29."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What does the x-axis represent?",
+    "answer": "The x-axis represents the different markets."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What does the y-axis represent?",
+    "answer": "The y-axis represents total sales in US dollars."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What is the title of this chart?",
+    "answer": "The title of this chart is 'Total Sales by Market'."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What are the names of the markets shown?",
+    "answer": "The markets shown are: APAC, EU, US, LATAM, EMEA, Africa, Canada."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "Which two markets have the highest sales?",
+    "answer": "The two markets with the highest sales are APAC ($3,585,833.00) and EU ($2,938,139.00)."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What is the difference between the highest and lowest markets?",
+    "answer": "The difference in sales between the highest (APAC) and lowest (Canada) markets is $3,518,901.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "Which markets are above average in sales?",
+    "answer": "The markets above average sales are: APAC, EU, US, LATAM."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What is the total sales for the APAC market?",
+    "answer": "The total sales for the APAC market is $3,585,833.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What percentage of total sales does the APAC market represent?",
+    "answer": "The APAC market represents 28.4% of total sales."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "Is the APAC market above or below average?",
+    "answer": "The APAC market is above average with $3,585,833.00 in sales (average is $1,806,129.29)."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What is the total sales for the EU market?",
+    "answer": "The total sales for the EU market is $2,938,139.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What percentage of total sales does the EU market represent?",
+    "answer": "The EU market represents 23.2% of total sales."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "Is the EU market above or below average?",
+    "answer": "The EU market is above average with $2,938,139.00 in sales (average is $1,806,129.29)."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What is the total sales for the US market?",
+    "answer": "The total sales for the US market is $2,297,354.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What percentage of total sales does the US market represent?",
+    "answer": "The US market represents 18.2% of total sales."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "Is the US market above or below average?",
+    "answer": "The US market is above average with $2,297,354.00 in sales (average is $1,806,129.29)."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What is the total sales for the LATAM market?",
+    "answer": "The total sales for the LATAM market is $2,164,687.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What percentage of total sales does the LATAM market represent?",
+    "answer": "The LATAM market represents 17.1% of total sales."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "Is the LATAM market above or below average?",
+    "answer": "The LATAM market is above average with $2,164,687.00 in sales (average is $1,806,129.29)."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What is the total sales for the EMEA market?",
+    "answer": "The total sales for the EMEA market is $806,184.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What percentage of total sales does the EMEA market represent?",
+    "answer": "The EMEA market represents 6.4% of total sales."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "Is the EMEA market above or below average?",
+    "answer": "The EMEA market is below average with $806,184.00 in sales (average is $1,806,129.29)."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What is the total sales for the Africa market?",
+    "answer": "The total sales for the Africa market is $783,776.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What percentage of total sales does the Africa market represent?",
+    "answer": "The Africa market represents 6.2% of total sales."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "Is the Africa market above or below average?",
+    "answer": "The Africa market is below average with $783,776.00 in sales (average is $1,806,129.29)."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What is the total sales for the Canada market?",
+    "answer": "The total sales for the Canada market is $66,932.00."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "What percentage of total sales does the Canada market represent?",
+    "answer": "The Canada market represents 0.5% of total sales."
+  },
+  {
+    "image": "E:\\ChartBased_QA\\ChartBased_QA\\charts\\sales_by_market.png",
+    "question": "Is the Canada market above or below average?",
+    "answer": "The Canada market is below average with $66,932.00 in sales (average is $1,806,129.29)."
+  }
+]
